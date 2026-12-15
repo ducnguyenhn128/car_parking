@@ -1,2 +1,6 @@
 # Auto detect text files and perform LF normalization
 * text=auto
+
+# Gradle wrapper must keep Unix line endings / binary integrity
+gradlew text eol=lf
+*.jar binary
